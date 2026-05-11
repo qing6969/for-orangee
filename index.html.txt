@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我们的恋爱纪念日 ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Microsoft YaHei",sans-serif;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ===== 首页 ===== */
+
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+    position:relative;
+}
+
+h1{
+    font-size:68px;
+    margin-bottom:25px;
+    animation:fadeIn 2s ease;
+}
+
+.subtitle{
+    font-size:28px;
+    line-height:1.8;
+    max-width:850px;
+}
+
+.days{
+    margin-top:40px;
+    font-size:48px;
+    padding:20px 40px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== 区域 ===== */
+
+.section{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.section h2{
+    font-size:50px;
+    margin-bottom:50px;
+}
+
+/* ===== 照片墙 ===== */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    border-radius:25px;
+    overflow:hidden;
+    backdrop-filter:blur(10px);
+    transition:0.4s;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+.card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.card p{
+    padding:20px;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* ===== 情书 ===== */
+
+.love-letter{
+    max-width:900px;
+    margin:auto;
+    background:rgba(255,255,255,0.15);
+    padding:60px;
+    border-radius:30px;
+    font-size:24px;
+    line-height:2;
+    backdrop-filter:blur(12px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== Spotify ===== */
+
+.music-box{
+    max-width:800px;
+    margin:50px auto;
+    padding:20px;
+}
+
+/* ===== Footer ===== */
+
+footer{
+    text-align:center;
+    padding:60px 20px;
+    font-size:26px;
+}
+
+/* ===== 爱心 ===== */
+
+.heart{
+    position:fixed;
+    color:white;
+    animation:float 6s linear infinite;
+    pointer-events:none;
+    z-index:999;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) scale(0);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-10vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ===== 手机适配 ===== */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:42px;
+    }
+
+    .subtitle{
+        font-size:20px;
+    }
+
+    .days{
+        font-size:30px;
+    }
+
+    .section h2{
+        font-size:36px;
+    }
+
+    .love-letter{
+        padding:35px;
+        font-size:20px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== 首页 ===== -->
+
+<header>
+
+    <h1>❤️ 我们的故事 ❤️</h1>
+
+    <div class="subtitle">
+        从 2026 年 4 月 6 日开始，<br>
+        我的世界因为你变得更加温柔。<br><br>
+
+        谢谢你来到我的生活里，<br>
+        希望未来的每一天，<br>
+        我都能继续陪在你身边。✨
+    </div>
+
+    <div class="days" id="daysTogether">
+        我们已经在一起 0 天 ❤️
+    </div>
+
+</header>
+
+<!-- ===== 照片墙 ===== -->
+
+<section class="section">
+
+    <h2>📸 我们的回忆</h2>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1200&auto=format&fit=crop">
+            <p>
+                第一次心动的时候，<br>
+                我就知道你会变成特别的人。
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop">
+            <p>
+                和你在一起之后，<br>
+                普通的日子也开始闪闪发光。
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1200&auto=format&fit=crop">
+            <p>
+                希望以后很多很多年，<br>
+                我们都能一直这样幸福。❤️
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== 情书 ===== -->
+
+<section class="section">
+
+    <h2>💌 写给你的话</h2>
+
+    <div class="love-letter">
+
+        遇见你之前，<br>
+        我从来没有想过，<br>
+        原来真的会有一个人，<br>
+        能让整个世界都变得温柔。<br><br>
+
+        谢谢你陪我经历生活里的每一个瞬间，<br>
+        谢谢你包容我的小脾气，<br>
+        也谢谢你愿意一直留在我身边。<br><br>
+
+        未来很长，<br>
+        我想一直牵着你的手走下去。❤️
+
+    </div>
+
+</section>
+
+<!-- ===== Spotify 音乐 ===== -->
+
+<section class="section">
+
+    <h2>🎵 属于我们的歌</h2>
+
+    <div class="music-box">
+
+        <iframe
+        data-testid="embed-iframe"
+        style="border-radius:12px"
+        src="https://open.spotify.com/embed/track/6kEzWfX8TilHN8FenwdxCE?utm_source=generator"
+        width="100%"
+        height="352"
+        frameBorder="0"
+        allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- ===== Footer ===== -->
+
+<footer>
+
+    永远爱你 ❤️
+
+</footer>
+
+<script>
+
+/* ===== 恋爱天数 ===== */
+
+const loveDate = new Date('2026-04-06');
+const today = new Date();
+
+const diffTime = today - loveDate;
+
+const diffDays = Math.floor(
+    diffTime / (1000 * 60 * 60 * 24)
+);
+
+document.getElementById('daysTogether').innerHTML =
+`我们已经在一起 ${diffDays} 天 ❤️`;
+
+
+/* ===== 漂浮爱心 ===== */
+
+function createHeart(){
+
+    const heart = document.createElement('div');
+
+    heart.classList.add('heart');
+
+    heart.innerHTML = '❤';
+
+    heart.style.left = Math.random() * 100 + 'vw';
+
+    heart.style.fontSize =
+    (Math.random() * 25 + 20) + 'px';
+
+    heart.style.animationDuration =
+    (Math.random() * 3 + 3) + 's';
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,400);
+
+</script>
+
+</body>
+</html>
